@@ -1,9 +1,9 @@
 ## CRAN Task View: Analysis of Spatial Data
 
-**Maintainer:** | Roger Bivand
-**Contact:**    | Roger.Bivand at nhh.no
-**Version:**    | 2016-11-27
-**URL:**        |[https://CRAN.R-project.org/view=Spatial](https://CRAN.R-project.org/view=Spatial)
+| **Maintainer:** | Roger Bivand |
+| **Contact:**    | Roger.Bivand at nhh.no |
+| **Version:**    | 2016-11-27 |
+| **URL:**        |[https://CRAN.R-project.org/view=Spatial](https://CRAN.R-project.org/view=Spatial) |
 
 Base R includes many functions that can be used for reading, visualising, and analysing spatial data. The focus in this view is on "geographical" spatial data, where observations can be identified with geographical locations, and where additional information about these locations may be retrieved if the location is recorded with care. Base R functions are complemented by contributed packages, some of which are on CRAN, and others are still in development. One active location is [R-Forge](http://R-Forge.R-project.org/) , which lists "Spatial Data and Statistics" projects in its [project tree](http://R-Forge.R-project.org/softwaremap/trove_list.php) . Information on R-spatial packages, especially [sp](https://cran.r-project.org/web/packages/sp/index.html) is posted on the R-Forge rspatial project [website](http://rspatial.R-Forge.R-project.org/) , including a visualisation gallery. Active development of [sp](https://cran.r-project.org/web/packages/sp/index.html) is continuing on [Github](https://github.com/edzer/sp) .
 
