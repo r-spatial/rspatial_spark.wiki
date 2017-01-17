@@ -1,4 +1,4 @@
-*copied from [CRAN Spatial Task View](https://cran.r-project.org/web/views/Spatial.html) as proof of concept - see [Issue](https://github.com/tim-salabim/rspatial/issues/9#issuecomment-273309096)
+*copied from [CRAN Spatial Task View](https://cran.r-project.org/web/views/Spatial.html) as proof of concept - see [Issue](https://github.com/tim-salabim/rspatial/issues/9#issuecomment-273309096)*
 
 <hr/>
 
