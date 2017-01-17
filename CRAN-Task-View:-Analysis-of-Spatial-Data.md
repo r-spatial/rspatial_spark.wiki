@@ -1,6 +1,8 @@
-*copied from [CRAN Spatial Task View](https://cran.r-project.org/web/views/Spatial.html) as proof of concept**
+*copied from [CRAN Spatial Task View](https://cran.r-project.org/web/views/Spatial.html) as proof of concept*
 
 See [Issue](https://github.com/tim-salabim/rspatial/issues/9#issuecomment-273309096)
+
+<hr/>
 
 ## CRAN Task View: Analysis of Spatial Data
 
