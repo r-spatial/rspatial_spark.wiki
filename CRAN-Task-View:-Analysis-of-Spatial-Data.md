@@ -1,5 +1,7 @@
 ## CRAN Task View: Analysis of Spatial Data
 
+|                 |                |
+| --------------- | -------------- |
 | **Maintainer:** | Roger Bivand |
 | **Contact:**    | Roger.Bivand at nhh.no |
 | **Version:**    | 2016-11-27 |
